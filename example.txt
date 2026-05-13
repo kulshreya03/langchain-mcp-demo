@@ -1,0 +1,170 @@
+{
+  "inputs": {
+    "messages": [
+      {
+        "content": "How is the current weather in New York?",
+        "role": "user"
+      }
+    ]
+  },
+  "outputs": {
+    "messages": [
+      {
+        "content": "How is the current weather in New York?",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "human",
+        "id": "46efead7-ba1e-490e-be72-392254d2610d"
+      },
+      {
+        "content": "",
+        "additional_kwargs": {
+          "function_call": {
+            "name": "xweather_get_current_weather",
+            "arguments": "{\"location\": \"New York\"}"
+          },
+          "__gemini_function_call_thought_signatures__": {
+            "3ecf1c54-0bf2-4c68-b77e-3f69b85a443d": "CpwCAQw51sdsXG0z4qeOnDc2z9KU3/IEYpLQeBjUYrtHiC4m3hmUk+tpDdtInTkZEuju61gUccn1HJO+W/hNHNHXARFpVn03+DIvwVPx2QuQ83D7dIjouZnJyz64ReXsZby158KCk4uJXY5emtTW3NBS2u6bRlsLDHIIhJKZfyBHFWm9M4UQUJtnJ/axxfdFaz39Lce15Etuc3ejAiNyLc6coLbQ/mDRd2aRM6lfuKx/sYx841Jhc0nzwgXS8eiAjLyeY6fhxyBM7kItjxDyjLIeplXwkxj3KKb9tN4c7QsFPue9BsLqS7Etm46iu6CR3Bq4iEGrHP3hPI1jhmTky5bVdtihpkVl9bOTCJOgpyhJ58O1AtFAqc0wIla2XXE="
+          }
+        },
+        "response_metadata": {
+          "finish_reason": "STOP",
+          "model_name": "gemini-2.5-flash",
+          "safety_ratings": [],
+          "model_provider": "google_genai"
+        },
+        "type": "ai",
+        "id": "lc_run--019e1fd2-1725-7d11-9d6a-06b5924c5901-0",
+        "tool_calls": [
+          {
+            "name": "xweather_get_current_weather",
+            "args": {
+              "location": "New York"
+            },
+            "id": "3ecf1c54-0bf2-4c68-b77e-3f69b85a443d",
+            "type": "tool_call"
+          }
+        ],
+        "invalid_tool_calls": [],
+        "usage_metadata": {
+          "input_tokens": 13264,
+          "output_tokens": 76,
+          "total_tokens": 13340,
+          "input_token_details": {
+            "cache_read": 0
+          },
+          "output_token_details": {
+            "reasoning": 55
+          }
+        }
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"meta\":{\"requested_location\":\"40.712749, -74.005994\",\"interval\":\"current\",\"generated_utc\":\"2026-05-13T05:32:10.510832Z\"},\"place\":{\"city\":\"Manhattan\",\"state\":\"NY\",\"country\":\"US\",\"latitude\":40.712749,\"longitude\":-74.005994,\"timezone\":\"America/New_York\"},\"weather\":{\"dateTimeISO\":\"2026-05-13T01:32:00-04:00\",\"weather\":\"Clear\",\"icon\":\"clearn.png\",\"tempC\":10.42,\"tempF\":50.76,\"feelslikeC\":10.42,\"feelslikeF\":50.76,\"humidity\":75,\"dewpointC\":6.26,\"dewpointF\":43.27,\"windSpeedKPH\":7.0,\"windSpeedMPH\":4.35,\"windGustKPH\":13.11,\"windGustMPH\":8.15,\"windDir\":\"SSW\",\"pressureMB\":1018.0,\"pressureIN\":30.06,\"precipMM\":0.0,\"precipIN\":0.0,\"snowCM\":0.0,\"snowIN\":0.0,\"precipProbabilityPercent\":0,\"visibilityKM\":16.0,\"visibilityMI\":9.942,\"sky\":5,\"uvi\":0,\"isDay\":false},\"alerts\":[]}",
+            "id": "lc_9c6492d9-a092-4021-8caf-7c6f7ab1a103"
+          }
+        ],
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "xweather_get_current_weather",
+        "id": "31b6e4d3-4136-47a5-9b04-114efeff4893",
+        "tool_call_id": "3ecf1c54-0bf2-4c68-b77e-3f69b85a443d",
+        "artifact": {
+          "structured_content": {
+            "meta": {
+              "requested_location": "40.712749, -74.005994",
+              "interval": "current",
+              "generated_utc": "2026-05-13T05:32:10.510832Z"
+            },
+            "place": {
+              "city": "Manhattan",
+              "state": "NY",
+              "country": "US",
+              "latitude": 40.712749,
+              "longitude": -74.005994,
+              "timezone": "America/New_York"
+            },
+            "weather": {
+              "dateTimeISO": "2026-05-13T01:32:00-04:00",
+              "weather": "Clear",
+              "icon": "clearn.png",
+              "tempC": 10.42,
+              "tempF": 50.76,
+              "feelslikeC": 10.42,
+              "feelslikeF": 50.76,
+              "humidity": 75,
+              "dewpointC": 6.26,
+              "dewpointF": 43.27,
+              "windSpeedKPH": 7,
+              "windSpeedMPH": 4.35,
+              "windGustKPH": 13.11,
+              "windGustMPH": 8.15,
+              "windDir": "SSW",
+              "pressureMB": 1018,
+              "pressureIN": 30.06,
+              "precipMM": 0,
+              "precipIN": 0,
+              "snowCM": 0,
+              "snowIN": 0,
+              "precipProbabilityPercent": 0,
+              "visibilityKM": 16,
+              "visibilityMI": 9.942,
+              "sky": 5,
+              "uvi": 0,
+              "isDay": false
+            },
+            "alerts": []
+          }
+        },
+        "status": "success"
+      },
+      {
+        "content": "The current weather in Manhattan, New York is clear with a temperature of 10.42°C (50.76°F). The humidity is 75% and the wind speed is 7.0 km/h (4.35 mph) from the SSW. There is no precipitation.",
+        "additional_kwargs": {},
+        "response_metadata": {
+          "finish_reason": "STOP",
+          "model_name": "gemini-2.5-flash",
+          "safety_ratings": [],
+          "model_provider": "google_genai"
+        },
+        "type": "ai",
+        "id": "lc_run--019e1fd2-3bff-74b2-b451-cf70f60e8ff9-0",
+        "tool_calls": [],
+        "invalid_tool_calls": [],
+        "usage_metadata": {
+          "input_tokens": 13712,
+          "output_tokens": 67,
+          "total_tokens": 13779,
+          "input_token_details": {
+            "cache_read": 12850
+          }
+        }
+      }
+    ]
+  },
+  "error": null,
+  "metadata": {
+    "LANGSMITH_ENDPOINT": "https://aws.api.smith.langchain.com",
+    "LANGSMITH_PROJECT": "MCP Demo",
+    "LANGSMITH_TRACING": "true",
+    "ls_integration": "langchain_create_agent",
+    "ls_run_depth": 0
+  },
+  "langsmith": {
+    "organization": {
+      "name": "Personal",
+      "id": "fbf7c15e-6e2d-402b-ad5e-0437990803ab"
+    },
+    "workspace": {
+      "name": "Workspace 1",
+      "id": "d7c91f4c-cefe-4eec-9266-e6c281a36d86"
+    },
+    "tracing_project": {
+      "id": "3a266e2f-8817-4342-b351-9503e3ccdc16",
+      "name": "MCP Demo"
+    }
+  }
+}

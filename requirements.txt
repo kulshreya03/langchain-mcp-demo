@@ -1,0 +1,8 @@
+langchain-mcp-adapters
+fastmcp
+langchain
+langchain-google-genai
+python-dotenv
+mcp
+langchain_community
+langchain-groq
